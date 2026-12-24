@@ -1,0 +1,31 @@
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: transparent;
+    border-color: transparent;
+    opacity: 1;
+}
+
+.form-group {
+    position: relative;
+
+    &::before {
+        content: '';
+        width: 16px;
+        height: 16px;
+        position: absolute;
+        background-color: red;
+        border-radius: 50%;
+        display: none;
+        top: 10px;
+        left: -5px;
+
+    }
+
+    &.notCheckedIn::before {
+        display: block;
+    }
+
+    &.checkedIn::before {
+        background-color: rgb(47, 90, 4);
+    }
+}

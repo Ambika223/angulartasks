@@ -1,0 +1,21 @@
+<div class="container">
+    <div class="row">
+        <div class="col-12">
+            <app-passcount [totalcount]="passArr.length" [checkIndate]="checkInArr.length"></app-passcount>
+            <div class="card">
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li *ngFor="let pass of passArr" class="list-group-item">{{pass.fullname}}</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12" *ngFor="let pass of passArr">
+            <app-pass-card [passData]="pass" (emitRemovePassenger)="onRemove($event)"></app-pass-card>
+        </div>
+    </div>
+
+
+</div>
