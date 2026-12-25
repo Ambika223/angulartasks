@@ -1,4 +1,5 @@
-import { Component, OnInit, NgModule } from '@angular/core';
+import { Component, OnInit, NgModule, ViewChild } from '@angular/core';
+import { NgForm } from '@angular/forms';
 
 @Component({
   selector: 'app-templatedrivenform',
@@ -6,10 +7,14 @@ import { Component, OnInit, NgModule } from '@angular/core';
   styleUrls: ['./templatedrivenform.component.scss']
 })
 export class TemplatedrivenformComponent implements OnInit {
-
+  title = 'tdForm';
+  @ViewChild('signUpForm') signUpForm!: NgForm
   constructor() { }
 
   ngOnInit(): void {
   }
 
+  showStudent() {
+
+  }
 }
