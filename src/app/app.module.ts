@@ -11,7 +11,8 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { PassengerModule } from './shared/component/passenger/passenger/passenger.module';
 import { GetConfirmComponent } from './shared/component/get-confirm/get-confirm.component';
 import { MatButtonModule } from '@angular/material/button';
-import {FormsModule} from '@angular/forms'
+import { FormsModule } from '@angular/forms';
+import { ReactiveFormsModule } from '@angular/forms';
 @NgModule({
   declarations: [
     AppComponent,
@@ -28,8 +29,9 @@ import {FormsModule} from '@angular/forms'
     BrowserAnimationsModule,
     PassengerModule,
     MatButtonModule,
-    FormsModule
-],
+    FormsModule,
+    ReactiveFormsModule
+  ],
   providers: [],
   bootstrap: [AppComponent]
 })
